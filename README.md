@@ -1,6 +1,8 @@
 <h1 align="center">👻 Pacman AI — Neon Edition</h1>
 
-<!-- Logo / bannière : remplacer par une image du jeu -->
+<p align="center">
+  <img src="docs/media/pacman_1_gameplay.gif" width="520" alt="Gameplay Pacman AI" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine 5" />
@@ -17,7 +19,7 @@
 
 ## Contexte du Projet
 
-**Pacman AI** est un projet réalisé sous **Unreal Engine 5** en **C++** dans le cadre d'un cours d'intelligence artificielle pour le jeu vidéo.
+**Pacman AI** est un projet réalisé sous **Unreal Engine 5** en **C++** dans le cadre d'un cours d'intelligence artificielle pour le jeu vidéo à l'**UQAC**.
 
 🎯 **Objectif du projet :** recréer fidèlement les **IA des quatre fantômes** de Pac-Man à l'aide des outils d'IA d'Unreal (*Behavior Trees*, *Blackboards*, *NavMesh*).
 
@@ -56,7 +58,11 @@ Chaque fantôme a **sa propre façon de vous traquer**, comme dans le jeu origin
 
 ## Aperçu
 
-<!-- Ajouter ici des captures d'écran ou un GIF du jeu -->
+<p align="center">
+  <img src="docs/media/pacman_2_fantomes.gif" width="520" alt="Les fantômes traquent Pac-Man" />
+  <br>
+  <i>Les quatre fantômes, chacun avec sa propre stratégie de traque</i>
+</p>
 
 ---
 
