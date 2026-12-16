@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/Behavior_Trees-2121FF?style=flat-square" alt="Behavior Trees" />
 <img src="https://img.shields.io/badge/UQAC-2026-FFB8FF?style=flat-square" alt="UQAC 2026" />
 
-[Le projet](#le-projet) &nbsp;·&nbsp; [Les fantômes](#les-fantômes) &nbsp;·&nbsp; [Aperçu](#aperçu) &nbsp;·&nbsp; [Sous le capot](#sous-le-capot) &nbsp;·&nbsp; [Jouer](#jouer)
+[Le projet](#le-projet) &nbsp;|&nbsp; [Les fantômes](#les-fantômes) &nbsp;|&nbsp; [Aperçu](#aperçu) &nbsp;|&nbsp; [Sous le capot](#sous-le-capot) &nbsp;|&nbsp; [Jouer](#jouer)
 
 </div>
 
@@ -95,7 +95,7 @@ Phantom_IAController
 <summary><b>Stack technique</b></summary>
 <br>
 
-Unreal Engine 5.8 · C++ et Blueprints · Behavior Trees, Blackboards, NavMesh · UMG · Git LFS
+Unreal Engine 5.8 | C++ et Blueprints | Behavior Trees, Blackboards, NavMesh | UMG | Git LFS
 
 </details>
 
@@ -106,5 +106,5 @@ Le jeu sera bientôt disponible sur itch.io.
 <br>
 
 <div align="center">
-<sub>Sami Hajadi · UQAC 2026</sub>
+<sub>Sami Hajadi | UQAC 2026</sub>
 </div>
