@@ -71,7 +71,11 @@ Dans le jeu, on retrouve aussi :
 
 ## Jouer
 
-Le jeu sera bientôt disponible sur itch.io.
+Le jeu est disponible gratuitement sur itch.io, en version Windows.
+
+<div align="center">
+<a href="https://imas-01.itch.io/pacman-ai"><img src="https://img.shields.io/badge/itch.io-Jouer_gratuitement-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Jouer sur itch.io" /></a>
+</div>
 
 <br>
 
